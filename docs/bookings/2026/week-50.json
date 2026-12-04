@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-03T00:00:00+00:00",
+  "lastUpdate": "2026-12-04T00:00:00+00:00",
   "weekStart": "2026-12-07T00:00:00+00:00",
   "weekEnd": "2026-12-13T00:00:00+00:00",
   "buildings": [
@@ -933,6 +933,17 @@
           "roomId": 0,
           "roomName": "Møterom / Kjøkken",
           "bookings": [
+            {
+              "start": "2026-12-08T17:30:00",
+              "end": "2026-12-08T19:00:00",
+              "id": "1684178",
+              "color": "#da697a",
+              "borderColor": null,
+              "title": "kveldsmat j9",
+              "renterName": "HEGRA IDRETTSLAG.Håndball",
+              "partNr": 0,
+              "partLabel": null
+            },
             {
               "start": "2026-12-09T08:00:00",
               "end": "2026-12-09T11:00:00",
