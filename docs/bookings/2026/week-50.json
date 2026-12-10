@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09T00:00:00+00:00",
+  "lastUpdate": "2026-12-10T00:00:00+00:00",
   "weekStart": "2026-12-07T00:00:00+00:00",
   "weekEnd": "2026-12-13T00:00:00+00:00",
   "buildings": [
@@ -949,17 +949,6 @@
               "partLabel": "Squash bane 2"
             },
             {
-              "start": "2026-12-09T19:00:00",
-              "end": "2026-12-09T20:00:00",
-              "id": "1688288",
-              "color": "#da697a",
-              "borderColor": "#fff",
-              "title": "",
-              "renterName": "Privat",
-              "partNr": 1,
-              "partLabel": "Squash bane 1"
-            },
-            {
               "start": "2026-12-11T18:00:00",
               "end": "2026-12-11T19:00:00",
               "id": "1623417",
@@ -984,17 +973,6 @@
               "borderColor": "#fff",
               "title": "Trening ",
               "renterName": "Marius Børseth",
-              "partNr": 1,
-              "partLabel": "Squash bane 1"
-            },
-            {
-              "start": "2026-12-09T19:00:00",
-              "end": "2026-12-09T20:00:00",
-              "id": "1688288",
-              "color": "#da697a",
-              "borderColor": "#fff",
-              "title": "",
-              "renterName": "Privat",
               "partNr": 1,
               "partLabel": "Squash bane 1"
             }
