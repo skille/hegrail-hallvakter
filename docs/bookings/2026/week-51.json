@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T00:00:00+00:00",
+  "lastUpdate": "2026-12-11T00:00:00+00:00",
   "weekStart": "2026-12-14T00:00:00+00:00",
   "weekEnd": "2026-12-20T00:00:00+00:00",
   "buildings": [
@@ -907,6 +907,17 @@
               "color": "#da697a",
               "borderColor": null,
               "title": "kveldsmat j14",
+              "renterName": "HEGRA IDRETTSLAG.Håndball",
+              "partNr": 0,
+              "partLabel": null
+            },
+            {
+              "start": "2026-12-15T20:00:00",
+              "end": "2026-12-15T21:30:00",
+              "id": "1689813",
+              "color": "#ff9900",
+              "borderColor": null,
+              "title": "j16",
               "renterName": "HEGRA IDRETTSLAG.Håndball",
               "partNr": 0,
               "partLabel": null

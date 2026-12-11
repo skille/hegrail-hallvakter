@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T00:00:00+00:00",
+  "lastUpdate": "2026-12-11T00:00:00+00:00",
   "weekStart": "2026-12-07T00:00:00+00:00",
   "weekEnd": "2026-12-13T00:00:00+00:00",
   "buildings": [
@@ -272,17 +272,6 @@
               "borderColor": null,
               "title": "Seriespill 2. div. menn Futsal",
               "renterName": "NFF avd. TRØNDELAG",
-              "partNr": 0,
-              "partLabel": null
-            },
-            {
-              "start": "2026-12-13T10:00:00",
-              "end": "2026-12-13T20:00:00",
-              "id": "1589906",
-              "color": "#da697a",
-              "borderColor": null,
-              "title": "Kortbane",
-              "renterName": "HEGRA IDRETTSLAG.Håndball",
               "partNr": 0,
               "partLabel": null
             },
@@ -568,17 +557,6 @@
               "partLabel": null
             },
             {
-              "start": "2026-12-13T10:00:00",
-              "end": "2026-12-13T20:00:00",
-              "id": "1589906",
-              "color": "#da697a",
-              "borderColor": null,
-              "title": "Kortbane",
-              "renterName": "HEGRA IDRETTSLAG.Håndball",
-              "partNr": 0,
-              "partLabel": null
-            },
-            {
               "start": "2026-12-13T20:00:00",
               "end": "2026-12-13T22:00:00",
               "id": "1632236",
@@ -849,17 +827,6 @@
               "partLabel": null
             },
             {
-              "start": "2026-12-13T10:00:00",
-              "end": "2026-12-13T20:00:00",
-              "id": "1589906",
-              "color": "#da697a",
-              "borderColor": null,
-              "title": "Kortbane",
-              "renterName": "HEGRA IDRETTSLAG.Håndball",
-              "partNr": 0,
-              "partLabel": null
-            },
-            {
               "start": "2026-12-13T20:00:00",
               "end": "2026-12-13T22:00:00",
               "id": "1632236",
@@ -1039,17 +1006,6 @@
               "color": "#da697a",
               "borderColor": null,
               "title": "kveldsmat g12",
-              "renterName": "HEGRA IDRETTSLAG.Håndball",
-              "partNr": 0,
-              "partLabel": null
-            },
-            {
-              "start": "2026-12-13T10:00:00",
-              "end": "2026-12-13T20:00:00",
-              "id": "1589907",
-              "color": "#da697a",
-              "borderColor": null,
-              "title": null,
               "renterName": "HEGRA IDRETTSLAG.Håndball",
               "partNr": 0,
               "partLabel": null
