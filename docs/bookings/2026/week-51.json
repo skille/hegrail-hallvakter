@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13T00:00:00+00:00",
+  "lastUpdate": "2026-12-14T00:00:00+00:00",
   "weekStart": "2026-12-14T00:00:00+00:00",
   "weekEnd": "2026-12-20T00:00:00+00:00",
   "buildings": [
@@ -849,6 +849,28 @@
           "roomId": 0,
           "roomName": "Squashbane 1",
           "bookings": [
+            {
+              "start": "2026-12-14T12:30:00",
+              "end": "2026-12-14T14:00:00",
+              "id": "1690592",
+              "color": "#da697a",
+              "borderColor": "#fff",
+              "title": "Trening",
+              "renterName": "Jens Ivar Barane",
+              "partNr": 2,
+              "partLabel": "Squash bane 2"
+            },
+            {
+              "start": "2026-12-15T15:30:00",
+              "end": "2026-12-15T17:00:00",
+              "id": "1690611",
+              "color": "#da697a",
+              "borderColor": "#fff",
+              "title": "Fyfo",
+              "renterName": "Ivar Vigdenes",
+              "partNr": 2,
+              "partLabel": "Squash bane 2"
+            },
             {
               "start": "2026-12-15T16:00:00",
               "end": "2026-12-15T18:00:00",
