@@ -894,6 +894,17 @@
               "partLabel": "Squash bane 2"
             },
             {
+              "start": "2026-12-18T09:00:00",
+              "end": "2026-12-18T10:30:00",
+              "id": "1694434",
+              "color": "#da697a",
+              "borderColor": "#fff",
+              "title": "Trening",
+              "renterName": "Jens Ivar Barane",
+              "partNr": 1,
+              "partLabel": "Squash bane 1"
+            },
+            {
               "start": "2026-12-18T18:00:00",
               "end": "2026-12-18T19:00:00",
               "id": "1623417",
@@ -918,6 +929,17 @@
               "borderColor": "#fff",
               "title": "Trening ",
               "renterName": "Marius Børseth",
+              "partNr": 1,
+              "partLabel": "Squash bane 1"
+            },
+            {
+              "start": "2026-12-18T09:00:00",
+              "end": "2026-12-18T10:30:00",
+              "id": "1694434",
+              "color": "#da697a",
+              "borderColor": "#fff",
+              "title": "Trening",
+              "renterName": "Jens Ivar Barane",
               "partNr": 1,
               "partLabel": "Squash bane 1"
             }
