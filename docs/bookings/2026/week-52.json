@@ -465,6 +465,17 @@
           "roomName": "Squashbane 1",
           "bookings": [
             {
+              "start": "2026-12-21T11:00:00",
+              "end": "2026-12-21T12:30:00",
+              "id": "1695906",
+              "color": "#da697a",
+              "borderColor": "#fff",
+              "title": "Trening",
+              "renterName": "Jens Ivar Barane",
+              "partNr": 2,
+              "partLabel": "Squash bane 2"
+            },
+            {
               "start": "2026-12-22T16:00:00",
               "end": "2026-12-22T18:00:00",
               "id": "1647869",
