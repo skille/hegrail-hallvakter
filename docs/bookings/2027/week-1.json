@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31T00:00:00+00:00",
+  "lastUpdate": "2027-01-01T00:00:00+00:00",
   "weekStart": "2027-01-04T00:00:00+00:00",
   "weekEnd": "2027-01-10T00:00:00+00:00",
   "buildings": [
@@ -816,6 +816,17 @@
           "roomId": 0,
           "roomName": "Squashbane 1",
           "bookings": [
+            {
+              "start": "2027-01-04T10:30:00",
+              "end": "2027-01-04T12:00:00",
+              "id": "1703617",
+              "color": "#da697a",
+              "borderColor": "#fff",
+              "title": "Trening",
+              "renterName": "Jens Ivar Barane",
+              "partNr": 2,
+              "partLabel": "Squash bane 2"
+            },
             {
               "start": "2027-01-08T18:00:00",
               "end": "2027-01-08T19:00:00",
